@@ -1,0 +1,15 @@
+{
+  "name": "wa-tg-sound-sticker",
+  "version": "1.0.0",
+  "description": "WhatsApp & Telegram Sound Sticker Bridge (.stee)",
+  "main": "whatsapp_bridge.js",
+  "scripts": {
+    "start": "node whatsapp_bridge.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "fluent-ffmpeg": "^2.1.3",
+    "pino": "^9.5.0",
+    "sharp": "^0.33.5"
+  }
+}
